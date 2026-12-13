@@ -8,11 +8,7 @@ A direção de produto, experiência, narrativa e arte já foi definida nos docu
 
 ## Antes de alterar código
 
-1. Leia apenas os documentos indicados no prompt da tarefa.
-2. Inspecione o estado atual do projeto.
-3. Descreva em poucas linhas o plano técnico.
-4. Identifique riscos ou dependências.
-5. Só então implemente.
+Consulte documentos e estado real relevantes ao objetivo, inclusive referências adicionais quando necessárias. Planeje e identifique riscos na medida da complexidade, sem exigir uma etapa formal para alterações simples.
 
 ## Proibições
 
@@ -35,12 +31,7 @@ Não redesenhe uma feature para ficar mais fácil de implementar. Se algo for te
 
 ## Dependências
 
-Não adicione biblioteca relevante sem explicar:
-
-- por que ela é necessária;
-- o que resolve;
-- qual alternativa nativa ou já instalada foi considerada;
-- impacto aproximado de manutenção e bundle.
+Escolha dependências conforme necessidade, manutenção, compatibilidade e impacto de bundle. Prefira alternativas existentes quando equivalentes, sem impedir uma biblioteca útil nem exigir relatório ou aprovação para decisões técnicas já autorizadas.
 
 ## Placeholders
 
@@ -56,7 +47,7 @@ Não trate placeholder como arte final.
 
 ## Escopo
 
-Execute somente o milestone atual.
+Execute integralmente o objetivo atualmente autorizado; milestones históricos orientam o contexto, não impõem limites artificiais ao pedido atual.
 
 Não antecipe:
 - novas regiões;
@@ -80,13 +71,11 @@ Antes de concluir uma tarefa:
 
 ## Comunicação
 
-Se o requisito estiver ambíguo em um ponto que altera comportamento, arquitetura ou direção visual, pare e pergunte.
-
-Não invente uma decisão de produto.
+Resolva ambiguidades técnicas autonomamente com base no objetivo, nas evidências e nos requisitos aprovados. Consulte o proprietário apenas quando houver decisão material de produto, direção visual, autorização ou risco não resolvível de forma adequada. Não invente uma decisão de produto.
 
 ## Uso do modelo
 
-Este projeto foi estruturado para tarefas pequenas e focadas. Trate cada prompt como uma unidade de trabalho independente e não tente “melhorar o portfólio inteiro” por iniciativa própria.
+Dimensione a execução ao objetivo solicitado. Integre mudanças relacionadas e reformulações estruturais justificadas quando necessárias à entrega; não fragmente artificialmente o trabalho nem amplie o escopo para funcionalidades não solicitadas.
 
 <!-- BEGIN:nextjs-agent-rules -->
 
